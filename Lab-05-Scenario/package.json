@@ -1,0 +1,10 @@
+{
+  "name": "lab-05-scenario-reference",
+  "version": "1.0.0",
+  "description": "Proposed scenario reference implementation for Lab 5",
+  "main": "src/scenario-app.js",
+  "scripts": {
+    "start": "node src/scenario-app.js",
+    "test": "node --test test/scenario-app.test.js"
+  }
+}
