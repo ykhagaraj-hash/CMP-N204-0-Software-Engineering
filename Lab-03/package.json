@@ -1,0 +1,18 @@
+{
+  "name": "cmp-n204-0-lab-03-full-stack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Example full-stack development environment for Lab 3",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

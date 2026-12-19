@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3 Task Manager</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">CMP-N204-0 · SOFTWARE ENGINEERING</p>
+      <h1>Lab 3 Task Manager</h1>
+      <p class="intro">A simple full-stack application running with Node.js and Docker.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a task</h2>
+      <form id="task-form">
+        <label for="task-title">Task description</label>
+        <div class="form-row">
+          <input id="task-title" name="title" maxlength="120" required
+                 placeholder="Enter a task">
+          <button type="submit">Add task</button>
+        </div>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="list-heading">
+      <div class="list-heading">
+        <h2 id="list-heading">Tasks</h2>
+        <span id="task-count" class="count">0 tasks</span>
+      </div>
+      <ul id="task-list"></ul>
+    </section>
+
+    <footer>
+      <span id="api-status" class="status">Checking API…</span>
+      <span>Lab 3 demonstration application</span>
+    </footer>
+  </main>
+</body>
+</html>
